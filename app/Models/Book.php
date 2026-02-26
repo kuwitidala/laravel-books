@@ -1,0 +1,21 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Book extends Model
+{
+    protected $table = 'catalog';
+    protected $fillable = [
+        'name',
+        'author',
+        'price',
+        'description',
+        'image',
+        'pages',
+        'age',
+        'genre',
+        'category'
+    ];
+}
